@@ -1,0 +1,18 @@
+# data (download with download_data.py)
+volumes/
+data/
+*.parquet
+*.npy
+
+# model weights
+*.pt
+
+# environment / caches
+.venv/
+.cache/
+__pycache__/
+*.pyc
+
+# local logs
+download_log.txt
+download2_log.txt

@@ -1,0 +1,12 @@
+﻿seismicCubes_RFC_fullstack_2023_76361693 axis=0  baseline 0.3370  U-Net 0.7494
+seismicCubes_RFC_fullstack_2023_77692237 axis=1  baseline 0.2489  U-Net 0.5728
+seismicCubes_RFC_fullstack_2023_77692253 axis=1  baseline 0.3017  U-Net 0.4734
+seismicCubes_RFC_fullstack_2023_77700763 axis=0  baseline 0.3271  U-Net 0.6949
+seismicCubes_RFC_fullstack_2023_77701260 axis=0  baseline 0.3215  U-Net 0.5639
+seismicCubes_RFC_fullstack_2023_77701598 axis=0  baseline 0.1689  U-Net 0.5156
+seismicCubes_RFC_fullstack_2023_77702115 axis=0  baseline 0.1978  U-Net 0.5703
+seismicCubes_RFC_fullstack_2023_77702319 axis=0  baseline 0.2971  U-Net 0.6583
+seismicCubes_RFC_fullstack_2023_77702636 axis=1  baseline 0.3663  U-Net 0.6312
+seismicCubes_RFC_fullstack_2023_89194322 axis=1  baseline 0.3042  U-Net 0.7287
+
+validation volumes: 10   baseline SSIM 0.2871   U-Net SSIM 0.6158
